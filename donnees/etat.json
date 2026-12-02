@@ -16,5 +16,6 @@
   "pendingSetpoint": false,
   "vivant": "2026-12-02",
   "lastIgnition": "2026-12-02T06:51:26.074Z",
-  "pendingSince": "2026-12-02T06:51:26.074Z"
+  "pendingSince": "2026-12-02T06:51:26.074Z",
+  "pendingOff": "matin"
 }
