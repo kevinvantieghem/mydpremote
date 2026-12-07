@@ -14,7 +14,7 @@
     "extra:off:2026-12-06": "2026-12-06T21:51:21.287Z",
     "matin:on:2026-12-07": "2026-12-07T06:51:20.339Z"
   },
-  "pendingSetpoint": true,
+  "pendingSetpoint": false,
   "vivant": "2026-12-07",
   "lastIgnition": "2026-12-07T06:51:20.339Z",
   "pendingSince": "2026-12-07T06:51:20.339Z"
