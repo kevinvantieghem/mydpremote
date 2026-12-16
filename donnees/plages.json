@@ -3,7 +3,7 @@
     "id": "matin",
     "nom": "Matin",
     "debut": "07:50",
-    "fin": "09:25",
+    "fin": "09:15",
     "jours": [
       true,
       true,
@@ -19,7 +19,7 @@
     "id": "soir",
     "nom": "Soir",
     "debut": "19:00",
-    "fin": "22:50",
+    "fin": "22:45",
     "jours": [
       true,
       false,
@@ -35,7 +35,7 @@
     "id": "extra",
     "nom": "Au cas où",
     "debut": "21:00",
-    "fin": "22:50",
+    "fin": "22:45",
     "jours": [
       false,
       true,
