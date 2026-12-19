@@ -19,7 +19,7 @@
     "id": "soir",
     "nom": "Soir",
     "debut": "19:00",
-    "fin": "22:45",
+    "fin": "23:00",
     "jours": [
       true,
       false,
